@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Examination Records System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Student Examination Records System</h1>
+        <p class="subtitle">Camarines Sur Polytechnic Colleges - Nabua</p>
+
+        <!-- DASHBOARD -->
+        <div class="dashboard">
+            <div class="card">
+                <h3 id="totalStudents">0</h3>
+                <p>Total Students</p>
+            </div>
+            <div class="card">
+                <h3 id="classAverage">0</h3>
+                <p>Class Average</p>
+            </div>
+            <div class="card">
+                <h3 id="totalPassed">0</h3>
+                <p>Passed</p>
+            </div>
+            <div class="card">
+                <h3 id="totalFailed">0</h3>
+                <p>Failed</p>
+            </div>
+        </div>
+
+        <!-- ADD FORM -->
+        <div class="form-box">
+            <input id="studentName" placeholder="Enter Student Name">
+            <input id="studentId" placeholder="Enter Student ID">
+            <button onclick="addStudent()">+ Add Student</button>
+        </div>
+
+        <!-- SEARCH -->
+        <div class="search-box">
+            <input id="searchInput" placeholder="🔍 Search by Name or ID..." onkeyup="showStudents()">
+        </div>
+
+        <!-- TABLE -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Name</th>
+                    <th>Scores</th>
+                    <th>Average</th>
+                    <th>Grade</th>
+                    <th>Remarks</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="studentTableBody"></tbody>
+        </table>
+
+        <button class="clear-btn" onclick="clearAll()">Clear All Data</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

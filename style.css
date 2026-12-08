@@ -1,0 +1,32 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #f0f2f5; margin: 0; padding: 20px; }
+.container { max-width: 950px; margin: auto; background: white; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+h1 { text-align: center; color: #1a3a5f; margin-bottom: 5px; }
+.subtitle { text-align: center; color: #666; margin-top: 0; }
+
+.dashboard { display: flex; gap: 12px; margin: 20px 0; }
+.card { flex: 1; background: #1a3a5f; color: white; text-align: center; padding: 15px; border-radius: 10px; }
+.card h3 { margin: 0; font-size: 28px; }
+.card p { margin: 5px 0 0; font-size: 13px; }
+
+.form-box { display: flex; gap: 10px; margin-bottom: 15px; }
+.form-box input { flex: 1; padding: 12px; border: 1px solid #ccc; border-radius: 8px; }
+.form-box button { background: #28a745; color: white; border: none; padding: 12px 20px; border-radius: 8px; cursor: pointer; font-weight: bold; }
+.form-box button:hover { background: #218838; }
+
+.search-box input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; margin-bottom: 15px; }
+
+table { width: 100%; border-collapse: collapse; }
+th { background: #1a3a5f; color: white; padding: 12px; text-align: left; }
+td { padding: 10px; border-bottom: 1px solid #ddd; }
+tr:hover { background: #f9f9f9; }
+
+td button { padding: 6px 10px; border: none; border-radius: 6px; cursor: pointer; margin-right: 4px; }
+td button:nth-child(1) { background: #007bff; color: white; }
+td button:nth-child(2) { background: #ffc107; }
+td button:nth-child(3) { background: #dc3545; color: white; }
+
+.passed { color: green; font-weight: bold; }
+.failed { color: red; font-weight: bold; }
+
+.clear-btn { margin-top: 15px; background: #6c757d; color: white; border: none; padding: 10px 18px; border-radius: 8px; cursor: pointer; }
